@@ -184,3 +184,5 @@ match "/jobs" => Resque::Server, :anchor => false, :constraints => lambda { |req
 Check out [lib/resque/worker.rb](https://github.com/resque/resque/blob/master/lib/resque/worker.rb). 
 
 When a worker is initialized it's passed a list of queues, which is checks in the order that they're passed.
+
+## How Can I tell my Rails app to only use Resque in specific environments?
