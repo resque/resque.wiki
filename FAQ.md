@@ -134,6 +134,7 @@ Else we can add path to it.
 
 ## How do you work around the `MySQL server has gone away` error ?
 
+### Rails 3.x
 In your `perform` method, add the following line:
 
 ``` ruby
@@ -148,6 +149,23 @@ end
 The Rails doc says the following about `verify_active_connections!`:
 
     Verify active connections and remove and disconnect connections associated with stale threads.
+
+### Rails 4.x
+
+In your `perform` method, instead of `verify_active_connections!`, use:
+
+``` ruby
+class MyTask
+  def self.perform
+    ActiveRecord::Base.clear_active_connections!
+    # rest of your code
+  end
+end
+```
+
+From the Rails docs on [`clear_active_connections!`](http://api.rubyonrails.org/classes/ActiveRecord/ConnectionAdapters/ConnectionHandler.html#method-i-clear_active_connections-21):
+
+    Returns any connections in use by the current thread back to the pool, and also returns connections to the pool cached by threads that are no longer alive.
 
 ## How do you use redis' password?
 
