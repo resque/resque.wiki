@@ -94,6 +94,8 @@ Drop-in solution for delivering mails asynchronously: @Mailer.async_deliver.some
 Post your failed jobs to a Slack channel
 * "sonots / resque-worker-killer":https://github.com/sonots/resque-worker-killer ("gem":http://rubygems.org/gems/resque-worker-killer)
 Automatically kill a child of reque worker based on max memory
+* "sonots / resque_starter":https://github.com/sonots/resque_starter ("gem":http://rubygems.org/gems/resque_starter)
+Start and manage multiple resque workers leveraging Copy-on-write (CoW)
 
 h3. For 1.x only
 
