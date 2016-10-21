@@ -26,6 +26,8 @@ Test::Unit assertions for code that enqueues Resque jobs
 RSpec matcher for Resque
 * "drfeelngood / resque-batched-job":https://github.com/drfeelngood/resque-batched-job ("gem":http://rubygems.org/gems/resque-batched-job)
 Resque plugin that understands individual jobs can belong to something bigger than themselves
+* "mikemarsian / serially":https://github.com/mikemarsian/serially ("gem":http://rubygems.org/gems/serially)
+Declare the order in which Resque-based background tasks should run and implement them with blocks, using simple DSL, in ActiveRecord model or any Ruby class. The tasks will run serially, strictly one after the other. 
 * "thoward / resque-mission":https://github.com/thoward/resque-mission ("gem":http://rubygems.org/gems/resque-mission)
 Resque Missions are multi-step, resumable jobs (completed steps won't repeat), requires "resque-status":https://github.com/quirkey/resque-status
 * "jayniz / resque-loner":https://github.com/jayniz/resque-loner ("gem":http://rubygems.org/gems/resque-loner)
@@ -78,8 +80,6 @@ When you're in a hurry, you can cut to the front of the line
 Show history of recently executed resque jobs
 * "wallace / resque-lonely_job":https://github.com/wallace/resque-lonely_job ("gem":http://rubygems.org/gems/resque-lonely_job)
 Ensures that only one job for a given queue will be running on any worker at a given time
-* "mikemarsian / serially":https://github.com/mikemarsian/serially ("gem":http://rubygems.org/gems/serially)
-Resque-based background tasks that run serially, strictly one after the other, for ActiveRecord model or any Ruby class
 * "KensoDev / perform_later":https://github.com/kensodev/perform_later ("gem":http://rubygems.org/gems/perform_later)
 Methods to queue any method in any class or instance with no need for additional Worker class and no extra code
 * "eclubb / resque-approval":https://github.com/eclubb/resque-approval ("gem":http://rubygems.org/gems/resque-approval)
