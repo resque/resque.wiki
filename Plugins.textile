@@ -78,6 +78,8 @@ When you're in a hurry, you can cut to the front of the line
 Show history of recently executed resque jobs
 * "wallace / resque-lonely_job":https://github.com/wallace/resque-lonely_job ("gem":http://rubygems.org/gems/resque-lonely_job)
 Ensures that only one job for a given queue will be running on any worker at a given time
+* "mikemarsian / serially":https://github.com/mikemarsian/serially ("gem":http://rubygems.org/gems/serially)
+Resque-based background tasks that run serially, strictly one after the other, for ActiveRecord model or any Ruby class
 * "KensoDev / perform_later":https://github.com/kensodev/perform_later ("gem":http://rubygems.org/gems/perform_later)
 Methods to queue any method in any class or instance with no need for additional Worker class and no extra code
 * "eclubb / resque-approval":https://github.com/eclubb/resque-approval ("gem":http://rubygems.org/gems/resque-approval)
