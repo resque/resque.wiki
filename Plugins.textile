@@ -37,7 +37,7 @@ Unique jobs per queue. Based on resque-loner. For resque > =1.25.
 * "ono / resque-cleaner":https://github.com/ono/resque-cleaner ("gem":http://rubygems.org/gems/resque-cleaner)
 maintains the cleanliness of failed jobs on Resque
 * "applidget / resque-change_queue":https://github.com/applidget/resque-change_queue ("gem":http://rubygems.org/gems/resque-change_queue)
-maintains the cleanliness of failed jobs on Resque
+Requeue jobs from one queue to another based on criteria
 * "nevans / resque-pool":https://github.com/nevans/resque-pool ("gem":http://rubygems.org/gems/resque-pool)
 quickly fork a pool resque workers, saving memory (w/REE) and monitoring their uptime
 * "mpasternacki / resque-pool-dynamic":https://github.com/mpasternacki/resque-pool-dynamic ("gem":http://rubygems.org/gems/resque-pool-dynamic)
