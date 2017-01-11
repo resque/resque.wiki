@@ -100,6 +100,9 @@ Post your failed jobs to a Slack channel
 Automatically kill a child of reque worker based on max memory
 * "sonots / resque_starter":https://github.com/sonots/resque_starter ("gem":http://rubygems.org/gems/resque_starter)
 Start and manage multiple resque workers leveraging Copy-on-write (CoW)
+* "keylimetoolbox / resque-kubernetes":https://github.com/keylimetoolbox/resque-kubernetes ("gem":https://rubygems.org/gems/resque-kubernetes)
+Use Kubernetes jobs and autoscaling launch resque jobs that horizontally scale workers in the cluster.
+
 
 h3. For 1.x only
 
