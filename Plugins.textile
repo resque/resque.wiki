@@ -1,3 +1,5 @@
+* "honeybadger-io / honeybadger-ruby":https://github.com/honeybadger-io/honeybadger-ruby ("gem":https://rubygems.org/gems/honeybadger)
+Automatically report failures to "Honeybadger":https://www.honeybadger.io/
 * "rwdaigle / resque-instrumentation":https://github.com/rwdaigle/resque_instrumentation
 Instrument Resque using lifecycle hooks
 * "derfred / resque-fanout":https://github.com/derfred/resque-fanout ("gem":https://rubygems.org/gems/resque-fanout)
@@ -24,7 +26,7 @@ Adds locking, with optional timeout/deadlock handling to resque jobs
 Test::Unit assertions for code that enqueues Resque jobs
 * "leshill / resque_spec":https://github.com/leshill/resque_spec ("gem":http://rubygems.org/gems/resque_spec)
 RSpec matcher for Resque
-* "drfeelngood / resque-batched-job":https://github.com/drfeelngood/resque-batched-job ("gem":http://rubygems.org/gems/resque-batched-job)
+* "drfeelngood / resque-batched-job":https://github.com/drfeelngood/resque-batched-job ("gem":http://rubygems.org/gems/resque-batched-job)although you 
 Resque plugin that understands individual jobs can belong to something bigger than themselves
 * "mikemarsian / serially":https://github.com/mikemarsian/serially ("gem":http://rubygems.org/gems/serially)
 Declare the order in which Resque-based background tasks should run and implement them with blocks, using simple DSL, in ActiveRecord model or any Ruby class. The tasks will run serially, strictly one after the other. 
