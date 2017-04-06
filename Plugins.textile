@@ -151,6 +151,8 @@ Capistrano helper tasks for Resque (requeue & remove failed jobs)
 Delayed job queueing for Resque
 * "samgranieri / resque-jobs-per-fork":https://github.com/samgranieri/resque-jobs-per-fork ("gem":https://rubygems.org/gems/resque-jobs-per-fork)
 Have your resque workers process more that one job
+* "mishaconway / resque-compressible":https://github.com/MishaConway/resque-compressible ("gem":https://github.com/MishaConway/resque-compressible)
+Transparently compress and decompress job payloads!
 
 
 h3. Write your own: "PLUGINS":https://github.com/resque/resque/blob/master/docs/PLUGINS.md
