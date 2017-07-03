@@ -205,4 +205,4 @@ When a worker is initialized it's passed a list of queues, which is checks in th
 
 ## How Can I tell my Rails app to only use Resque in specific environments?
 
-## How can I remove a running job in one worker?
+## How can I write code for client to remove a running job in one worker(It's like a cancel feature)?
