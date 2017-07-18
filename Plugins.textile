@@ -3,9 +3,25 @@ Automatically report failures to "Honeybadger":https://www.honeybadger.io/
 * "rwdaigle / resque-instrumentation":https://github.com/rwdaigle/resque_instrumentation
 Instrument Resque using lifecycle hooks
 * "derfred / resque-fanout":https://github.com/derfred/resque-fanout ("gem":https://rubygems.org/gems/resque-fanout)
-Runtime configurable routing to queues useful for communication between multiple applications 
+Runtime configurable routing to queues useful for communication between multiple applications
+* "lantins / resque-retry":https://github.com/lantins/resque-retry ("gem":http://rubygems.org/gems/resque-retry)
+Provides retry, delay and exponential backoff support for resque jobs
+* "lantins / resque-lock-timeout":https://github.com/lantins/resque-lock-timeout ("gem":http://rubygems.org/gems/resque-lock-timeout)
+Adds locking, with optional timeout/deadlock handling to resque jobs
 * "mashion / resque-queue-lock":https://github.com/mashion/resque-queue-lock ("gem":https://rubygems.org/gems/resque-queue-lock)
 Two or more jobs with the same lock cannot be in the queue at the same time
+* "bartolsthoorn / resque-workers-lock":https://github.com/bartolsthoorn/resque-workers-lock ("gem":https://rubygems.org/gems/resque-workers-lock)
+Two or more jobs with the same lock cannot be processed simultaneously by multiple workers
+* "jayniz / resque-loner":https://github.com/jayniz/resque-loner ("gem":http://rubygems.org/gems/resque-loner)
+Support for unique jobs in defunkt/resque: Only one job with the same payload per queue
+* "neighborland / resque_solo":https://github.com/neighborland/resque_solo ("gem":https://rubygems.org/gems/resque_solo)
+Unique jobs per queue. Based on resque-loner. For resque > =1.25.
+* "wallace / resque-lonely_job":https://github.com/wallace/resque-lonely_job ("gem":http://rubygems.org/gems/resque-lonely_job)
+Ensures that only one job for a given queue will be running on any worker at a given time
+* "academicworks / resque-uniqueue":https://github.com/AcademicWorks/resque-uniqueue/ ("gem":https://rubygems.org/gems/resque-uniqueue)
+Unique resque queues using redis 2.6.0 scripting, sets and not much else
+* "will3216 / resque-better_unique":https://github.com/will3216/resque-better_unique/ ("gem":https://rubygems.org/gems/resque-better_unique)
+Finite control over job uniqueness in terms of how and when locks are made and released. Contains most if not all of the features of existing uniqueness/locking gems
 * "quirkey / resque-status":https://github.com/quirkey/resque-status ("gem":http://gemcutter.org/gems/resque-status)
 extension to the resque queue system that provides simple trackable jobs.
 * "bvandenbos / resque-scheduler":https://github.com/bvandenbos/resque-scheduler ("gem":http://gemcutter.org/gems/resque-scheduler)
@@ -16,12 +32,6 @@ Rails plugin for sending asynchronous email with ActionMailer and Resque
 Process your Paperclip attachments in the background with delayed_job or Resque.
 * "scotttam / resque-throttle":https://github.com/scotttam/resque-throttle ("gem":http://rubygems.org/gems/resque-throttle)
 Restrict the frequency in which certain jobs are run
-* "bartolsthoorn / resque-workers-lock":https://github.com/bartolsthoorn/resque-workers-lock ("gem":https://rubygems.org/gems/resque-workers-lock)
-Two or more jobs with the same lock cannot be processed simultaneously by multiple workers
-* "lantins / resque-retry":https://github.com/lantins/resque-retry ("gem":http://rubygems.org/gems/resque-retry)
-Provides retry, delay and exponential backoff support for resque jobs
-* "lantins / resque-lock-timeout":https://github.com/lantins/resque-lock-timeout ("gem":http://rubygems.org/gems/resque-lock-timeout)
-Adds locking, with optional timeout/deadlock handling to resque jobs
 * "justinweiss / resque_unit":https://github.com/justinweiss/resque_unit ("gem":http://rubygems.org/gems/resque_unit)
 Test::Unit assertions for code that enqueues Resque jobs
 * "leshill / resque_spec":https://github.com/leshill/resque_spec ("gem":http://rubygems.org/gems/resque_spec)
@@ -32,10 +42,6 @@ Resque plugin that understands individual jobs can belong to something bigger th
 Declare the order in which Resque-based background tasks should run and implement them with blocks, using simple DSL, in ActiveRecord model or any Ruby class. The tasks will run serially, strictly one after the other. 
 * "thoward / resque-mission":https://github.com/thoward/resque-mission ("gem":http://rubygems.org/gems/resque-mission)
 Resque Missions are multi-step, resumable jobs (completed steps won't repeat), requires "resque-status":https://github.com/quirkey/resque-status
-* "jayniz / resque-loner":https://github.com/jayniz/resque-loner ("gem":http://rubygems.org/gems/resque-loner)
-Support for unique jobs in defunkt/resque: Only one job with the same payload per queue
-* "neighborland / resque_solo":https://github.com/neighborland/resque_solo ("gem":https://rubygems.org/gems/resque_solo)
-Unique jobs per queue. Based on resque-loner. For resque > =1.25.
 * "ono / resque-cleaner":https://github.com/ono/resque-cleaner ("gem":http://rubygems.org/gems/resque-cleaner)
 maintains the cleanliness of failed jobs on Resque
 * "applidget / resque-change_queue":https://github.com/applidget/resque-change_queue ("gem":http://rubygems.org/gems/resque-change_queue)
@@ -82,16 +88,12 @@ resque plugin that modifies workers to pull jobs off queues, round-robin style
 When you're in a hurry, you can cut to the front of the line
 * "ilyakatz / resque-history":https://github.com/ilyakatz/resque-history("gem":https://rubygems.org/gems/resque-history)
 Show history of recently executed resque jobs
-* "wallace / resque-lonely_job":https://github.com/wallace/resque-lonely_job ("gem":http://rubygems.org/gems/resque-lonely_job)
-Ensures that only one job for a given queue will be running on any worker at a given time
 * "KensoDev / perform_later":https://github.com/kensodev/perform_later ("gem":http://rubygems.org/gems/perform_later)
 Methods to queue any method in any class or instance with no need for additional Worker class and no extra code
 * "eclubb / resque-approval":https://github.com/eclubb/resque-approval ("gem":http://rubygems.org/gems/resque-approval)
 Allows jobs to be sent to a temporary queue to await approval. Once the job is approved, it is placed on its normal queue.
 * "ticktricktrack / resque-web_no_act":https://github.com/ticktricktrack/resque-web_no_act ("gem":http://rubygems.org/gems/resque-web_no_act)
 A child-proofed version of the Resque web interface that's safe to use by less trustworthy personnel.
-* "academicworks / resque-uniqueue":https://github.com/AcademicWorks/resque-uniqueue/ ("gem":https://rubygems.org/gems/resque-uniqueue)
-Unique resque queues using redis 2.6.0 scripting, sets and not much else
 * "paulnsorensen / lifesaver":https://github.com/paulnsorensen/lifesaver/ ("gem":https://rubygems.org/gems/lifesaver)
 Uses Resque and Tire to asynchronously reindex elasticsearch when ActiveRecord models change
 * "fphilipe / resque-async_deliver":https://github.com/fphilipe/resque-async_deliver ("gem":http://rubygems.org/gems/resque-async_deliver)
