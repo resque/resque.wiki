@@ -8,7 +8,11 @@ Rails 4.2 introduced ActiveJob, a standard interface for job runners. Here is ho
 
 * In your `Rakefile` add the following to access resque rake tasks
 
-`require 'resque/tasks'` 
+`require 'resque/tasks'`
+
+If you're running Rails 5.x, also add
+
+`task 'resque:setup' => :environment`
 
 * Generate your job
 
