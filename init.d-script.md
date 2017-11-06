@@ -14,6 +14,5 @@ A prototype Ubuntu init.d script for resque can be found in [postmodern fork](ht
 
 ## Existing solutions
 
-* https://gist.github.com/1724049
 * http://pastebin.com/UXM15uVy
 * http://www.jigsawboys.com/2011/05/25/running-resque-workers-from-upstart-rvm/
