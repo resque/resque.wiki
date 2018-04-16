@@ -1,3 +1,5 @@
+* "airbrake / airbrake":https://github.com/airbrake/airbrake#resque ("gem":https://rubygems.org/gems/airbrake)
+Automatically report failures to "Airbrake":https://airbrake.io/
 * "honeybadger-io / honeybadger-ruby":https://github.com/honeybadger-io/honeybadger-ruby ("gem":https://rubygems.org/gems/honeybadger)
 Automatically report failures to "Honeybadger":https://www.honeybadger.io/
 * "rwdaigle / resque-instrumentation":https://github.com/rwdaigle/resque_instrumentation
