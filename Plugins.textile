@@ -110,6 +110,8 @@ Start and manage multiple resque workers leveraging Copy-on-write (CoW)
 Use Kubernetes jobs and autoscaling to launch resque jobs that horizontally scale workers in the cluster.
 * "mishaconway / resque-compressible":https://github.com/MishaConway/resque-compressible ("gem":https://github.com/MishaConway/resque-compressible)
 Transparently compress and decompress job payloads!
+* "flyerhzm / resque-restriction":https://github.com/flyerhzm/resque-restriction ("gem":https://rubygems.org/gems/resque-restriction)
+resque-restriction is an extension to resque queue system that restricts the execution number of certain jobs in a period time
 
 
 h3. For 1.x only
@@ -129,8 +131,6 @@ Lifecycle management for Resque jobs
 Have your resque workers process more that one job
 * "defunkt / resque-lock":https://github.com/defunkt/resque-lock ("gem":http://rubygems.org/gems/resque-lock)
 Ensure only one instance of your job is running at a time
-* "flyerhzm / resque-restriction":https://github.com/flyerhzm/resque-restriction ("gem":http://rubygems.org/gems/resque-restriction)
-resque-restriction is an extension to resque queue system that restricts the execution number of certain jobs in a period time
 * "kdonovan / resque-access_worker_from_job":https://github.com/kdonovan/resque-access_worker_from_job ("gem":http://rubygems.org/gems/resque-access_worker_from_job)
 Resque plugin allowing jobs to access to their calling worker at runtime (and thus to share sockets)
 * "idris / resque-progress":https://github.com/idris/resque-progress ("gem":http://rubygems.org/gems/resque-progress)
