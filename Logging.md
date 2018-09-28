@@ -1,4 +1,4 @@
-Resque supports any Logger that is a duck type of the Ruby standard library's built-in [Logger class](http://www.ruby-doc.org/stdlib-1.9.3/libdoc/logger/rdoc/Logger.html). By default Resque will log to STDOUT. You can reconfigure the logger with
+Resque supports any Logger that is a duck type of the Ruby standard library's built-in [Logger class](http://www.ruby-doc.org/stdlib-1.9.3/libdoc/logger/rdoc/Logger.html). By default Resque will log to STDOUT only if you change the formatter from default [Resque::QuietFormatter](https://github.com/resque/resque/blob/master/lib/resque/log_formatters/quiet_formatter.rb) to something that can produce other than empty strings. You can reconfigure the logger with
 
 ```ruby
 Resque.logger = MyLogger.new
