@@ -96,6 +96,8 @@ Show history of executed resque jobs organized by job.
 Methods to queue any method in any class or instance with no need for additional Worker class and no extra code
 * "eclubb / resque-approval":https://github.com/eclubb/resque-approval ("gem":http://rubygems.org/gems/resque-approval)
 Allows jobs to be sent to a temporary queue to await approval. Once the job is approved, it is placed on its normal queue.
+* "RealNobody / resque-approve":https://github.com/RealNobody/resque-approve("gem":https://rubygems.org/gems/resque-approve)
+Enqueue any job to a standalone queue to await approval.  When approved, it is enqueued to Resque as normal.  Powerful queue management available to allow great versatility and insights into the queues.
 * "ticktricktrack / resque-web_no_act":https://github.com/ticktricktrack/resque-web_no_act ("gem":http://rubygems.org/gems/resque-web_no_act)
 A child-proofed version of the Resque web interface that's safe to use by less trustworthy personnel.
 * "paulnsorensen / lifesaver":https://github.com/paulnsorensen/lifesaver/ ("gem":https://rubygems.org/gems/lifesaver)
