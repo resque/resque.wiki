@@ -203,6 +203,21 @@ Check out [lib/resque/worker.rb](https://github.com/resque/resque/blob/master/li
 
 When a worker is initialized it's passed a list of queues, which is checks in the order that they're passed.
 
+## How can I cache resque-web static assets?
+
+```
+# file config/initializers/resque.rb
+
+require 'resque/server'
+
+# set a cache time of 1 day in seconds = 86400
+module Resque
+  class Server < Sinatra::Base
+    set :static_cache_control, [:public, :max_age => 86400]
+  end
+end
+```
+
 ## How Can I tell my Rails app to only use Resque in specific environments?
 
 ## How can I write code for client to remove a running job in one worker(It's like a cancel feature)?
