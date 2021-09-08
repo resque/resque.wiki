@@ -1,9 +1,9 @@
 * "pboling / resque-unique_at_runtime":https://github.com/pboling/resque-unique_at_runtime ("gem":https://rubygems.org/gems/resque-unique_at_runtime)
-Ensure that jobs are unique at runtime. A rewrite, and update, of `resque-lonely_job`. Upgrades should be mostly find/replace seamless. Compatible with resque-unique_by_arity, and resque-unique_in_queue.
+Ensure that jobs are unique at runtime. A rewrite, and update, of @resque-lonely_job@. Upgrades should be mostly find/replace seamless. Compatible with @resque-unique_by_arity@, and @resque-unique_in_queue@.
 * "pboling / resque-unique_by_arity":https://github.com/pboling/resque-unique_by_arity ("gem":https://rubygems.org/gems/resque-unique_by_arity)
-Configure exacting specification of what "unique" means for a job. Compatible with resque-unique_at_tuntime, and resque-unique_in_queue.
+Configure exacting specification of what "unique" means for a job. Compatible with @resque-unique_at_tuntime@, and @resque-unique_in_queue@.
 * "pboling / resque-unique_in_queue":https://github.com/pboling/resque-unique_in_queue ("gem":https://rubygems.org/gems/resque-unique_at_runtime)
-Ensure that jobs are unique at queue-time (and in-queue). A rewrite, and update, of `resque-solo`, which was a rewrite of `resque_loner`. Upgrades should be mostly find/replace seamless. Compatible with resque-unique_by_arity, and resque-unique_in_queue.
+Ensure that jobs are unique at queue-time (and in-queue). A rewrite, and update, of @resque-solo@, which was a rewrite of @resque_loner@. Upgrades should be mostly find/replace seamless. Compatible with @resque-unique_by_arity@, and @resque-unique_in_queue@.
 * "airbrake / airbrake":https://github.com/airbrake/airbrake#resque ("gem":https://rubygems.org/gems/airbrake)
 Automatically report failures to "Airbrake":https://airbrake.io/
 * "honeybadger-io / honeybadger-ruby":https://github.com/honeybadger-io/honeybadger-ruby ("gem":https://rubygems.org/gems/honeybadger)
