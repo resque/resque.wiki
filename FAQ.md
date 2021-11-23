@@ -122,15 +122,30 @@ Add `ActiveRecord::Base.logger = Logger.new(STDOUT)` to your ruby class.
 
 Create folder `resque` inside your rails/lib. Copy files *.erb to override from /gems/resque.../lib/resque/server/views. Create softlinks from your rails/lib/... to gem path. The best way is use bash script for you development machine to create this softlinks and use your deploy.rb file to create softlinks with capistrano.
 
-## Why might Resque be serving up completely blank asset files (CSS & JS) when used with Rails 3.1? 
+## Why might Resque be serving up completely blank asset files (CSS & JS)? 
 
-This is not because of Rails, Nginx is the reason. So in nginx.conf you need to remove the asset serving 
-module location ~*  \.(jpg|jpeg|png|gif|ico|css|js)$ 
+This is usually related to the web server configuration. Below are instructions for Apache and Nginx.
+
+### Apache
+
+Rack uses the X-SendFile header to serve resque-web's UI assets out of the gem. Since your gem installation is typically located outside of your deployed project root and some web servers do not serve files outside of the project root by default for security reasons, you may need to tweak your Apache configuration.
+
+* In your Rails application, set `config.action_dispatch.x_sendfile_header = "X-Sendfile"`.
+* On your web server, install the [XSendFile](https://tn123.org/mod_xsendfile/) module
+* Update the appropriate Apache configuration file to enable the module and allow it to serve assets from the gem:
+```
+XSendFile on
+XSendFilePath /path/to/shared/bundle
+```
+XSendFilePath allow-lists a directory from which static files are allowed to be served. This should be at least the path to where `resque` is installed.
+
+### Nginx
+
+In nginx.conf, remove the asset serving module location ~*  \.(jpg|jpeg|png|gif|ico|css|js)$ 
 
 This will server the static assets of Resque.
 
 Else we can add path to it.
-
 
 ## How do you work around the `MySQL server has gone away` error ?
 
