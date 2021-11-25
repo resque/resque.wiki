@@ -191,7 +191,9 @@ Resque.redis = Redis.new(:host => 'foo',
                          :port => 'foo',
                          :password => 'foo')
 ```
-## How do you protect resque-web with Devise?
+## How do you protect resque-web?
+
+### Using Devise
 Change your `routes.rb` file to authenticate your users.
 
 ```ruby
@@ -210,6 +212,32 @@ If you need to be more specific with your authentication conditions, you can inc
 match "/jobs" => Resque::Server, :anchor => false, :constraints => lambda { |req|
     req.env['warden'].authenticated? and req.env['warden'].user.can_view_resque?
   }
+```
+
+### Using [Authlogic](https://github.com/binarylogic/authlogic)
+
+Leverage Authlogic's Sinatra adapter, and refine the conditions under which a user should be allowed to access resque-web:
+
+```ruby
+# lib/resque_admins.rb
+
+require "authlogic/controller_adapters/sinatra_adapter"
+
+class ResqueAdmins
+  def self.matches?(request)
+    Authlogic::Session::Base.controller =
+      Authlogic::ControllerAdapters::SinatraAdapter::Adapter.new(request)
+    user_session = UserSession.find
+    user_session && user_session.user.can_view_resque?
+  end
+end
+```
+
+Add a custom constraint to your resque-web route:
+```ruby
+# config/routes.rb
+
+mount Resque::Server.new, :at => "/resque", constraints: ResqueAdmins
 ```
 
 ## How does Resque workers choose which jobs to take from multiple queues?
