@@ -236,6 +236,7 @@ end
 Add a custom constraint to your resque-web route:
 ```ruby
 # config/routes.rb
+require 'resque/server'
 
 mount Resque::Server.new, :at => "/resque", constraints: ResqueAdmins
 # fall back to a default page, such as /login, if the constraint does not return `true`
