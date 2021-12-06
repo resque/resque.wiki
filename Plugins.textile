@@ -22,6 +22,8 @@ Unique resque queues using redis 2.6.0 scripting, sets and not much else
 Finite control over job uniqueness in terms of how and when locks are made and released. Contains most if not all of the features of existing uniqueness/locking gems
 * "scotttam / resque-throttle":https://github.com/scotttam/resque-throttle ("gem":http://rubygems.org/gems/resque-throttle)
 Restrict the frequency in which certain jobs are run
+* "malomalo / resque-throttler":https://github.com/malomalo/resque-throttler ("gem":https://rubygems.org/gems/resque-throttler)
+Rate limit how many times a job can be run from a queue
 * "julienXX / resque-waiting-room":https://github.com/julienXX/resque-waiting-room ("gem":https://rubygems.org/gems/resque-waiting-room)
 Resque plugin that throttles your jobs
 * "flyerhzm / resque-restriction":https://github.com/flyerhzm/resque-restriction ("gem":https://rubygems.org/gems/resque-restriction)
