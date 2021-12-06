@@ -1,5 +1,7 @@
 h3. Throttling
 
+* "resque / resque-loner":https://github.com/resque/resque-loner ("gem":http://rubygems.org/gems/resque-loner)
+Support for unique jobs in defunkt/resque: Only one job with the same payload per queue
 * "pboling / resque-unique_at_runtime":https://github.com/pboling/resque-unique_at_runtime ("gem":https://rubygems.org/gems/resque-unique_at_runtime)
 Ensure that jobs are unique at runtime. A rewrite, and update, of @resque-lonely_job@. Upgrades should be mostly find/replace seamless. Compatible with @resque-unique_by_arity@, and @resque-unique_in_queue@.
 * "pboling / resque-unique_by_arity":https://github.com/pboling/resque-unique_by_arity ("gem":https://rubygems.org/gems/resque-unique_by_arity)
@@ -12,8 +14,6 @@ Adds locking, with optional timeout/deadlock handling to resque jobs
 Two or more jobs with the same lock cannot be in the queue at the same time
 * "bartolsthoorn / resque-workers-lock":https://github.com/bartolsthoorn/resque-workers-lock ("gem":https://rubygems.org/gems/resque-workers-lock)
 Two or more jobs with the same lock cannot be processed simultaneously by multiple workers
-* "jayniz / resque-loner":https://github.com/jayniz/resque-loner ("gem":http://rubygems.org/gems/resque-loner)
-Support for unique jobs in defunkt/resque: Only one job with the same payload per queue
 * "neighborland / resque_solo":https://github.com/neighborland/resque_solo ("gem":https://rubygems.org/gems/resque_solo)
 Unique jobs per queue. Based on resque-loner. For resque > =1.25.
 * "wallace / resque-lonely_job":https://github.com/wallace/resque-lonely_job ("gem":http://rubygems.org/gems/resque-lonely_job)
@@ -31,7 +31,7 @@ resque-restriction is an extension to resque queue system that restricts the exe
 
 h3. Scheduling
 
-* "bvandenbos / resque-scheduler":https://github.com/bvandenbos/resque-scheduler ("gem":http://gemcutter.org/gems/resque-scheduler)
+* "resque / resque-scheduler":https://github.com/resque/resque-scheduler ("gem":http://rubygems.org/gems/resque-scheduler)
 A light-weight job scheduling system built on top of resque
 
 h3. Logging
@@ -69,11 +69,11 @@ h3. Other
 Runtime configurable routing to queues useful for communication between multiple applications
 * "lantins / resque-retry":https://github.com/lantins/resque-retry ("gem":http://rubygems.org/gems/resque-retry)
 Provides retry, delay and exponential backoff support for resque jobs
-* "quirkey / resque-status":https://github.com/quirkey/resque-status ("gem":http://gemcutter.org/gems/resque-status)
+* "quirkey / resque-status":https://github.com/quirkey/resque-status ("gem":http://rubygems.org/gems/resque-status)
 extension to the resque queue system that provides simple trackable jobs.
-* "zapnap / resque_mailer":https://github.com/zapnap/resque_mailer ("gem":http://gemcutter.org/gems/resque_mailer)
+* "zapnap / resque_mailer":https://github.com/zapnap/resque_mailer ("gem":http://rubygems.org/gems/resque_mailer)
 Rails plugin for sending asynchronous email with ActionMailer and Resque
-* "jrgifford / delayed_paperclip":https://github.com/jrgifford/delayed_paperclip  ("gem":http://gemcutter.org/gems/delayed_paperclip)
+* "jrgifford / delayed_paperclip":https://github.com/jrgifford/delayed_paperclip  ("gem":http://rubygems.org/gems/delayed_paperclip)
 Process your Paperclip attachments in the background with delayed_job or Resque.
 * "drfeelngood / resque-batched-job":https://github.com/drfeelngood/resque-batched-job ("gem":http://rubygems.org/gems/resque-batched-job)
 Resque plugin that understands individual jobs can belong to something bigger than themselves
@@ -150,7 +150,7 @@ Resque plugin to allow declaring serial queues
 
 h3. Unmaintained?
 
-* "sickill / merb-resque-mailer":https://github.com/sickill/merb-resque-mailer ("gem":http://gemcutter.org/gems/merb-resque-mailer)
+* "sickill / merb-resque-mailer":https://github.com/sickill/merb-resque-mailer ("gem":http://rubygems.org/gems/merb-resque-mailer)
 Merb plugin for putting mail delivery jobs onto Resque queue
 * "bitbckt / resque-lifecycle":https://github.com/bitbckt/resque-lifecycle ("gem":http://rubygems.org/gems/resque-lifecycle)
 Lifecycle management for Resque jobs
