@@ -16,8 +16,6 @@ Two or more jobs with the same lock cannot be in the queue at the same time
 Two or more jobs with the same lock cannot be processed simultaneously by multiple workers
 * "neighborland / resque_solo":https://github.com/neighborland/resque_solo ("gem":https://rubygems.org/gems/resque_solo)
 Unique jobs per queue. Based on resque-loner. For resque > =1.25.
-* "wallace / resque-lonely_job":https://github.com/wallace/resque-lonely_job ("gem":http://rubygems.org/gems/resque-lonely_job)
-Ensures that only one job for a given queue will be running on any worker at a given time
 * "academicworks / resque-uniqueue":https://github.com/AcademicWorks/resque-uniqueue/ ("gem":https://rubygems.org/gems/resque-uniqueue)
 Unique resque queues using redis 2.6.0 scripting, sets and not much else
 * "will3216 / resque-better_unique":https://github.com/will3216/resque-better_unique/ ("gem":https://rubygems.org/gems/resque-better_unique)
@@ -186,7 +184,8 @@ Capistrano helper tasks for Resque (requeue & remove failed jobs)
 Delayed job queueing for Resque
 * "samgranieri / resque-jobs-per-fork":https://github.com/samgranieri/resque-jobs-per-fork ("gem":https://rubygems.org/gems/resque-jobs-per-fork)
 Have your resque workers process more that one job
-
+* "wallace / resque-lonely_job":https://github.com/wallace/resque-lonely_job ("gem":http://rubygems.org/gems/resque-lonely_job)
+Ensures that only one job for a given queue will be running on any worker at a given time
 
 
 h3. Write your own: "PLUGINS":https://github.com/resque/resque/blob/master/docs/PLUGINS.md
