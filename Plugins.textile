@@ -51,6 +51,8 @@ Show history of executed resque jobs organized by job.
 
 h3. Front End
 
+* "resque / resque-web":https://github.com/resque/resque-web ("gem":https://rubygems.org/gems/resque-web)
+A Rails-based frontend to the Resque job queue system.
 * "kmullin / resque-sliders":https://github.com/kmullin/resque-sliders ("gem":https://rubygems.org/gems/resque-sliders)
 A Resque plugin that enables complete control over your running Resque Workers, all from the Resque-Web UI
 * "ticktricktrack / resque-web_no_act":https://github.com/ticktricktrack/resque-web_no_act ("gem":http://rubygems.org/gems/resque-web_no_act)
