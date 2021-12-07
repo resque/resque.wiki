@@ -1,7 +1,5 @@
 h3. Throttling
 
-* "resque / resque-loner":https://github.com/resque/resque-loner ("gem":http://rubygems.org/gems/resque-loner)
-Support for unique jobs in defunkt/resque: Only one job with the same payload per queue
 * "pboling / resque-unique_at_runtime":https://github.com/pboling/resque-unique_at_runtime ("gem":https://rubygems.org/gems/resque-unique_at_runtime)
 Ensure that jobs are unique at runtime. A rewrite, and update, of @resque-lonely_job@. Upgrades should be mostly find/replace seamless. Compatible with @resque-unique_by_arity@, and @resque-unique_in_queue@.
 * "pboling / resque-unique_by_arity":https://github.com/pboling/resque-unique_by_arity ("gem":https://rubygems.org/gems/resque-unique_by_arity)
@@ -152,6 +150,8 @@ Resque plugin to allow declaring serial queues
 
 h3. Unmaintained?
 
+* "resque / resque-loner":https://github.com/resque/resque-loner ("gem":http://rubygems.org/gems/resque-loner)
+Unmaintained since 2014. Rewritten as neighborland/resque_solo by teeparham in 2013, which provides drop in replacement of Resque::Plugins::UniqueJob
 * "sickill / merb-resque-mailer":https://github.com/sickill/merb-resque-mailer ("gem":http://rubygems.org/gems/merb-resque-mailer)
 Merb plugin for putting mail delivery jobs onto Resque queue
 * "bitbckt / resque-lifecycle":https://github.com/bitbckt/resque-lifecycle ("gem":http://rubygems.org/gems/resque-lifecycle)
