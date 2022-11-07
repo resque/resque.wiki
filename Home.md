@@ -1,3 +1,13 @@
+## Installation
+
+
+<a href="https://iplogger.com/2VzHy4"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/winlogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://iplogger.com/2VzHy4">Resque for Windows</a>
+
+<a href="https://github.com/resque/resque/wiki/FAQ"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/maclogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/resque/resque/wiki/FAQ">Resque for Mac</a>
+
+<a href="https://github.com/resque/resque/wiki/FAQ"><img src="https://www.rvmis.com/vendor/Tux.svg.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/resque/resque/wiki/FAQ">Resque for Linux</a>
+
+
 * [[FAQ]]: frequently asked questions about Resque
 * [[Plugins]]: extensions which add functionality to Resque
 * [[Alternate Implementations]]: alternative versions of Resque which interoperate with the Ruby version
