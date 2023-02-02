@@ -31,6 +31,8 @@ h3. Scheduling
 
 * "resque / resque-scheduler":https://github.com/resque/resque-scheduler ("gem":http://rubygems.org/gems/resque-scheduler)
 A light-weight job scheduling system built on top of resque
+* "resque / resque-stagger":https://github.com/parikshit223933/resque-stagger ("gem":http://rubygems.org/gems/resque-stagger)
+A tiny ruby gem built on top of resque-scheduler to stagger your jobs across a time range.
 
 h3. Logging
 
